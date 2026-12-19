@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Xinhao Li - AI Agent Engineering &amp; Full-Stack Development" src="./assets/hero-light.svg" width="100%" />
+  <img alt="YeTan-yusheng - Backend Agent Application Development" src="./assets/hero-light.svg" width="100%" />
 </picture>
 
 <br />
