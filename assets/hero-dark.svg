@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Xinhao Li - AI Agent Engineering and Full-Stack Development">
+  <style>
+    .bg { fill: #0d1117; }
+    .line { stroke: #e6edf3; stroke-width: 1.5; opacity: 0.82; }
+    .line-sub { stroke: #e6edf3; stroke-width: 1; opacity: 0.22; }
+    .accent { fill: #e0462d; }
+    .ink { fill: #e6edf3; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    .muted { fill: #8b949e; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .on-accent { fill: #ffffff; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .on-accent-mono { fill: #ffffff; opacity: 0.85; font-family: "JetBrains Mono", "SFMono-Regular", Consolas, Menlo, monospace; }
+  </style>
+
+  <!-- Pure flat dark background matching GitHub dark canvas -->
+  <rect width="1200" height="360" class="bg" />
+
+  <!-- Outer structural frame -->
+  <rect x="24" y="24" width="1152" height="312" fill="none" class="line" />
+
+  <!-- Horizontal grid dividers -->
+  <line x1="24" y1="68" x2="1176" y2="68" class="line" />
+  <line x1="24" y1="268" x2="1176" y2="268" class="line" />
+
+  <!-- Vertical grid dividers -->
+  <line x1="820" y1="68" x2="820" y2="268" class="line" />
+  <line x1="408" y1="268" x2="408" y2="336" class="line-sub" />
+  <line x1="792" y1="268" x2="792" y2="336" class="line-sub" />
+
+  <!-- Top metadata bar -->
+  <circle cx="52" cy="46" r="4" class="accent" />
+  <text x="66" y="51" class="muted mono" font-size="12" letter-spacing="1.4">NO. 01 // PROFILE MANIFEST</text>
+  <text x="1152" y="51" text-anchor="end" class="muted mono" font-size="12" letter-spacing="1.4">YETAN-YUSHENG  ·  PRAGMATIC ENGINEERING</text>
+
+  <!-- Left hero block -->
+  <text x="48" y="146" class="ink" font-size="60" font-weight="800" letter-spacing="-1.5">Xinhao Li</text>
+  <text x="48" y="192" class="ink" font-size="22" font-weight="600" letter-spacing="0.2">后端 Agent 应用开发</text>
+  <text x="48" y="228" class="muted mono" font-size="13.5" letter-spacing="0.4">LangGraph  /  RAG  /  FastAPI  /  Vue 3  /  TypeScript</text>
+
+  <!-- Right Swiss red anchor block -->
+  <rect x="844" y="92" width="308" height="152" class="accent" />
+  <text x="868" y="124" class="on-accent-mono" font-size="11" letter-spacing="2">CORE FOCUS</text>
+  <text x="868" y="164" class="on-accent" font-size="30" font-weight="800" letter-spacing="-0.5">Multi-Agent</text>
+  <text x="868" y="194" class="on-accent" font-size="18" font-weight="500" opacity="0.92">Full-Stack Systems &amp; Skills</text>
+  <line x1="868" y1="212" x2="1128" y2="212" stroke="#ffffff" stroke-width="1" opacity="0.35" />
+  <text x="868" y="230" class="on-accent-mono" font-size="11" letter-spacing="1">LANGGRAPH  ·  OOXML  ·  ANTI-AI TONE</text>
+
+  <!-- Bottom 3-column index -->
+  <text x="48" y="294" class="muted mono" font-size="11" letter-spacing="1.6">01 / FULL-STACK SYSTEMS</text>
+  <text x="48" y="317" class="ink mono" font-size="14" font-weight="600">lab-agent  ·  agents-interview</text>
+
+  <text x="432" y="294" class="muted mono" font-size="11" letter-spacing="1.6">02 / AGENT SKILLS</text>
+  <text x="432" y="317" class="ink mono" font-size="14" font-weight="600">ppt-deai  ·  human-like-writer</text>
+
+  <text x="816" y="294" class="muted mono" font-size="11" letter-spacing="1.6">03 / PROFILE</text>
+  <text x="816" y="317" class="ink mono" font-size="14" font-weight="600">github.com/YeTan-yusheng</text>
+</svg>
