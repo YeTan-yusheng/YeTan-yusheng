@@ -49,14 +49,6 @@
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/YeTan-yusheng/YeTan-yusheng/output/github-snake.svg" width="100%" />
 </picture>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-  <img alt="GitHub Metrics" src="./assets/metrics-light.svg" width="100%" />
-</picture>
-
 ---
 
 ## `04` 联系 · Contact
